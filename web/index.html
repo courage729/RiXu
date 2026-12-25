@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fffaeb">
+<link rel="icon" href="icon.svg">
+<title>日序</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+ <time id="clock" aria-label="当前时间"></time>
+ <div id="words" lang="en"><div id="lead"></div><div id="after"></div></div>
+ <div class="date"><svg width="48" height="45" viewBox="-25 -31 50 47" fill="#ff7132"><path transform="rotate(-84)" d="M-1.4 -16L0 -28L1.4 -16Z"/><path transform="rotate(-70)" d="M-1.4 -16L0 -23L1.4 -16Z"/><path transform="rotate(-56)" d="M-1.4 -16L0 -28L1.4 -16Z"/><path transform="rotate(-42)" d="M-1.4 -16L0 -23L1.4 -16Z"/><path transform="rotate(-28)" d="M-1.4 -16L0 -28L1.4 -16Z"/><path transform="rotate(-14)" d="M-1.4 -16L0 -23L1.4 -16Z"/><path transform="rotate(0)" d="M-1.4 -16L0 -28L1.4 -16Z"/><path transform="rotate(14)" d="M-1.4 -16L0 -23L1.4 -16Z"/><path transform="rotate(28)" d="M-1.4 -16L0 -28L1.4 -16Z"/><path transform="rotate(42)" d="M-1.4 -16L0 -23L1.4 -16Z"/><path transform="rotate(56)" d="M-1.4 -16L0 -28L1.4 -16Z"/><path transform="rotate(70)" d="M-1.4 -16L0 -23L1.4 -16Z"/><path transform="rotate(84)" d="M-1.4 -16L0 -28L1.4 -16Z"/><path d="M-13 0A13 13 0 0 1 13 0Z"/><path d="M-21 3H21M-14 7H14M-6 11H6" stroke="#fe5a22" stroke-width="1.8"/></svg><svg class="moon" aria-hidden="true" viewBox="0 0 48 45" fill="#ffd59b"><path d="M28 36A17 17 0 1 1 24 4a15.3 15.3 0 0 0 13 24 17 17 0 0 1-9 8Z"/><path d="m35 4 1.6 6 5.8 1.4-5.8 1.6-1.6 6-1.5-6-5.6-1.6 5.6-1.4ZM26 17l.9 3.2 3.3 1-3.3.9-.9 3.3-1-3.3-3.3-.9 3.3-1Z"/><path d="M13 40h18" fill="none" stroke="#ffd59b" stroke-width="2.2" stroke-linecap="round"/></svg><span id="today"></span><button id="find" aria-label="搜索事项" title="搜索事项  ⌘ K"></button><button id="privacy" aria-label="隐私模式" title="隐私模式"></button><button id="preferences" title="偏好设置" aria-label="偏好设置"></button><button id="files" aria-label="本地文件" title="本地文件" disabled></button><button id="fullscreen" type="button" aria-label="进入全屏"></button></div>
+</header>
+<div class="boards">
+ <main inert></main>
+ <div id="runway"><button id="kitten" type="button" aria-label="切换小猫动作"></button></div>
+</div>
+<footer inert>
+ <button data-action="archive" id="doneTotal" aria-label="已完成事项"></button>
+ <div class="history">
+  <button id="enlarge" title="展开完成热力图" aria-label="展开完成热力图"></button>
+  <div id="strip" role="group" aria-label="每日完成量，从上到下为冥想池、进行中、重点跟进"></div>
+ </div>
+ <button data-action="archive" id="allDone"></button>
+</footer>
+<div id="hover" hidden></div>
+<dialog id="atlas" aria-labelledby="atlasTitle"></dialog>
+<dialog id="dialog" aria-labelledby="panelTitle"></dialog>
+<div id="syncError" role="alert" hidden><span></span><button id="tryAgain">重试</button><button id="keepCopy">导出当前页</button><button id="reopen">重新读取</button></div>
+<input type="file" id="importMD" accept=".md,text/markdown" hidden>
+<div id="feedback"  role="status" hidden></div>
+<canvas id="sparks" aria-hidden="true"></canvas>
+<dialog id="curtain" aria-label="隐私模式"><canvas aria-hidden="true"></canvas><button type="button" aria-label="退出隐私模式" title="退出隐私模式 · Esc"></button></dialog>
+<script src="icons.js"></script>
+<script src="main.js"></script>
+<script src="art.js"></script>
+<script src="space.js"></script>
+<script src="editor.js"></script>
+<script src="interpret.js"></script>
+<script src="quick.js"></script>
+<script src="pet.js"></script>
+<script src="examples.js"></script>
+<script src="files.js"></script>
+<script src="personal.js"></script>
+<script src="privacy.js"></script>
+<script src="capture.js"></script>
+<script src="start.js"></script>
+
+</body></html>
