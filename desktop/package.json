@@ -1,0 +1,13 @@
+{
+  "name": "rixu-desktop",
+  "productName": "RiXu",
+  "version": "1.2.0",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "45.8.2"
+  }
+}
